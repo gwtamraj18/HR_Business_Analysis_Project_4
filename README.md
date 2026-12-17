@@ -1,21 +1,25 @@
-# HR_Business_Analysis_Project_4
-HR Business Analysis – Project 4
-Project Overview
-This project focuses on analysing employee attendance, leave patterns and department performance across six departments.
-Project Objectives
-* Analyse employee attendance.
-* Understand employee leave patterns.
-* Review performance across six departments.
-* Identify areas for improvement.
-* Provide business recommendations using data analysis.
-Key Areas
-1. Employee Attendance Analysis
-2. Leave Pattern Analysis
-3. Department Performance
-4. Business Recommendations
-Tools Used
-* Microsoft Power BI
-* Data Analysis
-* Data Visualisation
-Conclusion
-This project helps understand employee attendance, leave patterns and department performance. It supports better workforce planning and informed business decisions.
+# HR Business Analysis – Project 4
+## Primary Business Recommendation
+**HR should establish a regular workforce monitoring process, prioritising employee exits and validating department-level workforce patterns before making staffing decisions.**
+## Project Overview
+This project uses Power BI to analyse workforce composition, employee employment status and workforce distribution to support HR planning and retention decisions.
+## Key Findings
+- Total employees: 400
+- Active employees: 327 (81.75%)
+- Exited employees: 73 (18.25%)
+- Employee exits represent 18.25% of the recorded workforce.
+## Business Objective
+Help HR understand workforce composition, monitor employee exits and identify areas requiring further investigation.
+## Tools Used
+- Microsoft Power BI
+- Power Query
+- Data visualisation
+- Business analysis
+## Deliverables
+- Power BI dashboard
+- HR Analytics Dashboard presentation
+- Insights and findings report
+## Limitations
+Department-level, location-level and job-level numerical findings have not yet been established in the available written analysis. The employee exit percentage is a workforce snapshot, not a verified annual attrition rate.
+## Conclusion
+The available figures show that 73 of 400 recorded employees have exited. HR should investigate exit patterns further before deciding which departments or employee groups require retention interventions.
